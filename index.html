@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFF9F2" />
+  <meta name="description" content="Personal portfolio Nayla Adelia Putrie — Soft Minimalist, Cream & Pink Aesthetic. Menampilkan profil, proyek, skill, sertifikat, dan kontak." />
+  <meta name="author" content="Nayla Adelia Putrie" />
+
+  <title>Nayla Adelia Putrie — Personal Portfolio</title>
+
+  <!-- Favicon minimalis -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23DFA6B2'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Playfair Display (heading) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <p class="preloader-name" id="preloaderName">Portfolio</p>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Kembali ke atas">
+        <span class="brand-mark" id="brandMark">N</span>
+        <span class="brand-text" id="brandText">Nayla<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <span class="hero-eyebrow fade-in" style="animation-delay:.05s">
+            <span class="dot"></span> <span id="heroGreeting">Hello, I'm</span>
+          </span>
+
+          <h1 class="hero-name fade-in" style="animation-delay:.15s" id="heroName">
+            Nayla <em>Adelia Putrie</em>
+          </h1>
+
+          <p class="hero-role fade-in" style="animation-delay:.25s" id="heroRole">
+            Student of Information Systems <span class="sep">•</span> Web Developer
+          </p>
+
+          <p class="hero-desc fade-in" style="animation-delay:.35s" id="heroDesc">
+            Saya membangun website yang bersih, rapi, dan nyaman dipakai — memadukan logika backend dengan desain antarmuka yang lembut dan fungsional.
+          </p>
+
+          <div class="hero-actions fade-in" style="animation-delay:.45s">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-layer-group"></i> View My Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fa-regular fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="social-row fade-in" style="animation-delay:.55s">
+            <span class="social-label">Follow</span>
+            <div class="social-row" id="heroSocial"></div>
+          </div>
+        </div>
+
+        <div class="hero-photo fade-in" style="animation-delay:.3s">
+          <span class="photo-blob" aria-hidden="true"></span>
+          <div class="photo-frame">
+            <img id="heroPhoto" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Crect width='4' height='5' fill='%23F6E9DF'/%3E%3C/svg%3E" alt="Foto profil Nayla Adelia Putrie" />
+          </div>
+
+          <div class="float-card float-card--tl">
+            <i class="fa-solid fa-code"></i>
+            <div><strong id="floatStat1">Web Dev</strong><span id="floatStat1Label">Frontend &amp; Backend</span></div>
+          </div>
+
+          <div class="float-card float-card--br">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div><strong id="floatStat2">S1</strong><span id="floatStat2Label">Sistem Informasi</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll ke About Me">
+        <span>Scroll</span>
+        <span class="line"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Tentang Saya</span>
+          <h2 class="section-title">About <em>Me</em></h2>
+          <p class="section-sub">Perkenalan singkat mengenai latar belakang, pendidikan, dan hal-hal yang saya tekuni.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal-left">
+            <span class="deco-ring" aria-hidden="true"></span>
+            <div class="frame">
+              <img id="aboutPhoto" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Crect width='4' height='5' fill='%23F6E9DF'/%3E%3C/svg%3E" alt="Foto Nayla Adelia Putrie" />
+            </div>
+            <div class="accent-box">
+              <strong id="aboutAccentValue">3+</strong>
+              <span id="aboutAccentLabel">Tahun Belajar<br />Web Development</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <h3 class="about-intro" id="aboutIntro">
+              Seorang pembelajar yang percaya bahwa website yang baik adalah website yang <em>sederhana</em> dan mudah dipahami.
+            </h3>
+
+            <p class="about-text" id="aboutText">
+              Saya tertarik pada pengembangan web, khususnya bagaimana sebuah sistem bekerja di balik layar sekaligus bagaimana ia terlihat dan terasa bagi penggunanya.
+            </p>
+
+            <dl class="bio-table" id="bioTable"></dl>
+
+            <h4 class="about-subtitle"><i class="fa-solid fa-book-open"></i> Riwayat Pendidikan</h4>
+            <div class="timeline" id="educationTimeline"></div>
+
+            <h4 class="about-subtitle"><i class="fa-solid fa-briefcase"></i> Pengalaman &amp; Organisasi</h4>
+            <div class="timeline" id="experienceTimeline"></div>
+
+            <h4 class="about-subtitle"><i class="fa-solid fa-seedling"></i> Minat &amp; Tujuan Karier</h4>
+            <p class="about-text" id="careerGoal" style="margin-bottom:18px">
+              Saya berencana berkembang sebagai web developer yang mampu membangun aplikasi web end-to-end, dengan fokus pada kualitas kode dan pengalaman pengguna.
+            </p>
+            <ul class="interest-tags" id="interestTags"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Portofolio</span>
+          <h2 class="section-title">My <em>Projects</em></h2>
+          <p class="section-sub">Kumpulan proyek yang saya kerjakan — mulai dari tugas perkuliahan hingga latihan pengembangan mandiri.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="projectFilter"></div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Kemampuan</span>
+          <h2 class="section-title">My <em>Skills</em></h2>
+          <p class="section-sub">Teknologi dan tools yang saya gunakan dalam proses belajar dan mengembangkan proyek.</p>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+
+        <p class="skills-note reveal" id="skillsNote">
+          <i class="fa-solid fa-circle-info"></i>
+          Tingkat kemampuan pada bagian ini adalah estimasi pribadi dan dapat disesuaikan kembali pada berkas <code>js/config.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Penghargaan</span>
+          <h2 class="section-title">My <em>Certificates</em></h2>
+          <p class="section-sub">Sertifikat keikutsertaan pada webinar dan pelatihan yang saya ikuti. Klik untuk melihat pratinjau.</p>
+        </div>
+
+        <div class="cert-grid" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Hubungi Saya</span>
+          <h2 class="section-title">Contact <em>Me</em></h2>
+          <p class="section-sub">Punya pertanyaan, tawaran kerja sama, atau ingin sekadar berdiskusi? Kirimkan pesan melalui formulir di bawah.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info -->
+          <div class="contact-info reveal-left">
+            <div class="info-card">
+              <span class="info-icon"><i class="fa-regular fa-envelope"></i></span>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:email@example.com" id="infoEmail">email@example.com</a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon"><i class="fa-solid fa-mobile-screen"></i></span>
+              <div>
+                <h4>WhatsApp / Telepon</h4>
+                <a href="#" id="infoPhone">+62 xxx xxxx xxxx</a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <h4>Lokasi</h4>
+                <p id="infoLocation">Indonesia</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon"><i class="fa-solid fa-share-nodes"></i></span>
+              <div>
+                <h4>Media Sosial</h4>
+                <div class="contact-social" id="contactSocial" style="margin-top:8px"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="contact-card reveal-right">
+            <h3>Send a Message</h3>
+            <p>Isi formulir berikut, pesan akan tersimpan ke database Supabase dan dibalas melalui email.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input class="input" type="text" id="fullName" name="fullName" placeholder="Nama lengkap Anda" autocomplete="name" required />
+                  <small class="form-error" data-error-for="fullName"></small>
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email Address <span class="req">*</span></label>
+                  <input class="input" type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required />
+                  <small class="form-error" data-error-for="email"></small>
+                </div>
+
+                <div class="form-field full">
+                  <label for="subject">Subject <span class="req">*</span></label>
+                  <input class="input" type="text" id="subject" name="subject" placeholder="Topik pesan" required />
+                  <small class="form-error" data-error-for="subject"></small>
+                </div>
+
+                <div class="form-field full">
+                  <label for="message">Message <span class="req">*</span></label>
+                  <textarea class="input" id="message" name="message" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                  <small class="form-error" data-error-for="message"></small>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary" id="submitBtn">
+                  <i class="fa-regular fa-paper-plane"></i> <span>Send Message</span>
+                </button>
+                <span class="form-note"><i class="fa-solid fa-lock"></i> Data Anda tidak dibagikan ke pihak lain.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-mark" id="footerBrandMark">N</span>
+            <span class="brand-text" id="footerBrandText">Nayla<span class="brand-dot">.</span></span>
+          </a>
+          <p id="footerTagline">Personal portfolio dengan nuansa soft minimalist — cream &amp; pink aesthetic.</p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <nav class="footer-links" id="footerNav"></nav>
+        </div>
+
+        <div>
+          <h4>Terhubung</h4>
+          <div class="footer-links" id="footerSocial"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> <span id="footerOwner">Nayla Adelia Putrie</span>. All rights reserved.</p>
+        <p>Dibuat dengan <i class="fa-solid fa-heart heart"></i> menggunakan HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- ============ LIGHTBOX (pratinjau sertifikat) ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau sertifikat">
+    <div class="lb-backdrop" data-lb-close></div>
+
+    <div class="lightbox-inner">
+      <button class="lb-close" id="lbClose" aria-label="Tutup pratinjau"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lb-nav lb-prev" id="lbPrev" aria-label="Sertifikat sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="lb-nav lb-next" id="lbNext" aria-label="Sertifikat berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+
+      <figure class="lb-figure">
+        <img id="lbImage" src="" alt="" />
+        <figcaption class="lb-caption">
+          <span class="lb-count" id="lbCount"></span>
+          <strong id="lbTitle"></strong>
+          <span class="lb-meta" id="lbMeta"></span>
+          <a class="lb-open" id="lbOpen" href="#" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka Berkas
+          </a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <div class="toast-body">
+      <strong id="toastTitle"></strong>
+      <span id="toastMsg"></span>
+    </div>
+  </div>
+
+  <noscript>
+    <p style="padding:20px;text-align:center">Website ini membutuhkan JavaScript untuk menampilkan konten secara dinamis.</p>
+  </noscript>
+
+  <!-- Supabase JS (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

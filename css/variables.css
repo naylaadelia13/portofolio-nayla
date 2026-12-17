@@ -1,0 +1,51 @@
+/* =========================================================
+   VARIABLES.CSS — Design Tokens (Soft Minimalist / Cream & Pink)
+   Semua warna, jarak, dan tipografi terpusat di sini.
+   ========================================================= */
+
+:root {
+  /* ---------- Warna Utama ---------- */
+  --cream:        #FFF9F2;   /* Primary Background  */
+  --beige:        #F6E9DF;   /* Secondary Background */
+  --pink-soft:    #F2C6CE;   /* Primary Accent      */
+  --pink-dusty:   #DFA6B2;   /* Secondary Accent    */
+  --brown:        #705B5C;   /* Text Color          */
+  --white:        #FFFFFF;   /* Card Background     */
+
+  /* ---------- Turunan / Bantuan ---------- */
+  --line:         #EFE2D8;   /* border tipis elegan */
+  --line-soft:    #F7EDE5;
+  --muted:        #9A8586;   /* teks sekunder */
+  --brown-deep:   #574445;   /* hover / heading kuat */
+  --pink-wash:    #FBE7EA;   /* aksen lembut */
+  --pink-line:    #E9C6CD;
+
+  /* ---------- Tipografi ---------- */
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body:    "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* ---------- Bayangan ---------- */
+  --shadow-xs: 0 2px 8px rgba(112, 91, 92, .05);
+  --shadow-sm: 0 6px 22px -12px rgba(112, 91, 92, .28);
+  --shadow-md: 0 18px 44px -26px rgba(112, 91, 92, .45);
+  --shadow-lg: 0 30px 60px -30px rgba(112, 91, 92, .40);
+  --shadow-pink: 0 14px 30px -16px rgba(223, 166, 178, .85);
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 100px;
+
+  /* ---------- Layout ---------- */
+  --container: 1160px;
+  --nav-h: 76px;
+  --section-y: 110px;
+
+  /* ---------- Transisi ---------- */
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --t-fast: .22s ease;
+  --t-base: .35s var(--ease);
+  --t-slow: .7s var(--ease);
+}
